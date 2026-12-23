@@ -40,7 +40,7 @@ public class RiftVfxRenderer extends GeoEntityRenderer<RiftVfxEntity> {
     private static final int MAX_GROUND_COINS = 700;      // mang rieng cho xu nay & nam tren dat
     private static final float COIN_SIZE_MIN = 0.50f;     // duong kinh nho nhat (block)
     private static final float COIN_SIZE_MAX = 0.72f;     // duong kinh lon nhat (block)
-    private static final float WALL_THICKNESS = 0.55f;    // do day man xu theo phuong vuong goc khe nut (block)
+    private static final float WALL_THICKNESS = 0.2f;    // do day man xu theo phuong vuong goc khe nut (block)
     private static final float TERM_VEL_MIN = 10.0f;      // van toc roi on dinh (block/s) -> giu mat do deu tu dinh toi dat
     private static final float TERM_VEL_MAX = 14.0f;
     private static final float VEL_DRAG = 2.8f;
