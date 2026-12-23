@@ -167,7 +167,8 @@ public class RiftVfxRenderer extends GeoEntityRenderer<RiftVfxEntity> {
                     RenderUtils.translateToPivotPoint(poseStack, bone);
                     RenderUtils.rotateMatrixAroundBone(poseStack, bone);
                     RenderUtils.scaleMatrixForBone(poseStack, bone);
-                    this.tmpVec.set(0.0f, -1.5f / 16.0f, 0.0f, 1.0f);
+                   // Dòng mới (lật ngược lại đúng tâm pixel rãnh nứt: +pivotX - 2*pivotX = -pivotX):
+                    this.tmpVec.set(-2.0f * bone.getPivotX() / 16.0f, -1.5f / 16.0f, 0.0f, 1.0f);
                     poseStack.peek().getPositionMatrix().transform(this.tmpVec);
                     this.currentBaseInverse.transform(this.tmpVec);
                     this.currentWallState.segX[segIdx] = this.tmpVec.x();
