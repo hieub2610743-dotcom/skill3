@@ -29,17 +29,17 @@ public class RiftVfxRenderer extends GeoEntityRenderer<RiftVfxEntity> {
     // Thong so vet nut (don vi: block)
     private static final float BASE_RIFT_Y = 3.0f;
     private static final float BASE_RIFT_LENGTH = 3.0f;
-    private static final float TARGET_RIFT_Y = 25.0f;
+    private static final float TARGET_RIFT_Y = 15.0f;
     private static final float TARGET_LENGTH = 20.0f;
     private static final float SCALE_LENGTH = TARGET_LENGTH / BASE_RIFT_LENGTH;
     private static final float SCALE_WIDTH = SCALE_LENGTH;
 
     // Cau hinh buc tuong xu (tuy chinh nhanh tai day)
-    private static final float WALL_SPAWN_RATE = 1800.0f; // xu/giay khi khe mo het (tang len 2100 neu muon dac hon nua)
-    private static final int MAX_FALLING_COINS = 3800;    // mang rieng cho xu dang roi (khong bi xu duoi dat chiem cho)
-    private static final int MAX_GROUND_COINS = 700;      // mang rieng cho xu nay & nam tren dat
-    private static final float COIN_SIZE_MIN = 0.50f;     // duong kinh nho nhat (block)
-    private static final float COIN_SIZE_MAX = 0.72f;     // duong kinh lon nhat (block)
+    private static final float WALL_SPAWN_RATE = 1000.0f; // xu/giay khi khe mo het (tang len 2100 neu muon dac hon nua)
+    private static final int MAX_FALLING_COINS = 2800;    // mang rieng cho xu dang roi (khong bi xu duoi dat chiem cho)
+    private static final int MAX_GROUND_COINS = 500;      // mang rieng cho xu nay & nam tren dat
+    private static final float COIN_SIZE_MIN = 0.30f;     // duong kinh nho nhat (block)
+    private static final float COIN_SIZE_MAX = 0.52f;     // duong kinh lon nhat (block)
     private static final float WALL_THICKNESS = 0.05f;    // do day man xu theo phuong vuong goc khe nut (block)
     private static final float TERM_VEL_MIN = 10.0f;      // van toc roi on dinh (block/s) -> giu mat do deu tu dinh toi dat
     private static final float TERM_VEL_MAX = 14.0f;
