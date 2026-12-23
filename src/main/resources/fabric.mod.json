@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "riftvfx",
+  "version": "${version}",
+  "name": "Rift VFX",
+  "description": "Vet nut khong gian lo lung cao 25 block, dai 20 block, do buc tuong xu 4 loai (50% xu vang) dac kin cham dung mat dat.",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.riftvfx.RiftVfxMod"
+    ],
+    "client": [
+      "com.example.riftvfx.RiftVfxModClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": "*",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*",
+    "geckolib": "*"
+  }
+}
